@@ -38,6 +38,4 @@ Complete modules in the order assigned through Issues.
 
 - Write readable, properly formatted code.
 - Test your program before submitting.
-- Explain important concepts in the module README.
-- Include actual program output where requested.
-- Be prepared to explain your implementation during review.
+- Explain important concepts in 
